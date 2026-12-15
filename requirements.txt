@@ -1,0 +1,11 @@
+numpy
+scikit-learn
+faiss-cpu
+pypdf
+anthropic
+fastapi
+uvicorn
+httpx
+pytest
+# Optional: neural embeddings for the 'sbert' embedder (downloads a model on first use)
+# sentence-transformers

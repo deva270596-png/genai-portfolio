@@ -1,0 +1,14 @@
+[
+  {"question": "How many days do I have to request a refund?", "expected_doc": "refund_policy"},
+  {"question": "I forgot my login credentials, what should I do?", "expected_doc": "password_reset"},
+  {"question": "How many API requests per minute can I make?", "expected_doc": "api_rate_limits"},
+  {"question": "What happens if I exceed the request limit?", "expected_doc": "api_rate_limits"},
+  {"question": "What uptime does Acme guarantee?", "expected_doc": "service_levels"},
+  {"question": "Do I get service credits if there is an outage?", "expected_doc": "service_levels"},
+  {"question": "How long are my deleted files kept?", "expected_doc": "data_retention"},
+  {"question": "How do I export my data before closing my account?", "expected_doc": "data_retention"},
+  {"question": "When am I charged each month?", "expected_doc": "billing_cycle"},
+  {"question": "Will I pay extra if I upgrade my plan in the middle of the month?", "expected_doc": "billing_cycle"},
+  {"question": "Can I use an authenticator app for extra security?", "expected_doc": "two_factor_auth"},
+  {"question": "What are the first steps after creating an account?", "expected_doc": "onboarding_guide"}
+]
